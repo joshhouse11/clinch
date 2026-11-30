@@ -1,6 +1,6 @@
 # Subreddit mod outreach tracker (director owns)
 
-Next wave (once the first 5 are sent): Panthers, Browns, Patriots, Rams, Giants. All are bubble teams with a 25-42 point game in Week 12.
+Pack size cut to 3 on 2026-11-30 after two unsent packs. Order: Seahawks/Packers/Lions (wk of 11-30), then Bears/Vikings, then Rams, Giants, Panthers, Patriots, Browns.
 
 Status values: not contacted / drafted <date> / contacted <date> / yes / no / follow up <date>.
 One follow-up per sub, ever. A "no" is final. When a sub says yes, record exactly what they agreed to under "Agreements".
@@ -10,17 +10,17 @@ Sizes and rules: Reddit is blocked from the agent sandbox, so sizes marked "?" a
 
 | Priority | Subreddit | Size | Self-promo / bot rules | Existing weekly threads | Status | Notes |
 |---|---|---|---|---|---|---|
-| 1 | r/GreenBayPackers | ? | unverified | game/post-game threads (assumed) | redrafted 2026-11-23 (11-16 draft never sent) | 6-4, 38%; at LA wk 12 worth ~38 pts (60/22) |
-| 1 | r/CHIBears | ~423K (thehiveindex) | unverified | unverified | redrafted 2026-11-23 (11-16 draft never sent) | 8-2, 90%; Thanksgiving at DET worth ~13 pts (96/83) |
-| 1 | r/detroitlions | ? | unverified | unverified | redrafted 2026-11-23 (11-16 draft never sent) | 8-2, 90%, 41% div; Thanksgiving vs CHI worth ~12 pts (97/85) |
-| 1 | r/minnesotavikings | ? | unverified | unverified | redrafted 2026-11-23 (11-16 draft never sent) | 7-3, 84%; vs ATL wk 12 worth ~21 pts (91/70) |
-| 1 | r/Seahawks | ? | unverified | unverified | redrafted 2026-11-23 (11-16 draft never sent) | 6-4, 48%; at SF wk 12 worth ~29 pts (65/36) |
-| 2 | r/LosAngelesRams | ? | unverified | | not contacted | 6-4, 44%; vs GB wk 12 worth ~36 pts |
+| 1 | r/GreenBayPackers | ? | unverified | game/post-game threads (assumed) | redrafted 2026-11-30 (11-16, 11-23 drafts never sent) | 6-5, 24%; at NO wk 13 worth ~23 pts (32/9) |
+| 1 | r/CHIBears | ~423K (thehiveindex) | unverified | unverified | held to wk of 12-07 (pack cut to 3) | 9-2, 96%, 49% div; vs JAX wk 13: div 59/35 |
+| 1 | r/detroitlions | ? | unverified | unverified | redrafted 2026-11-30 (11-16, 11-23 drafts never sent) | 8-3, 87%, 25% div; at ATL wk 13 worth ~17 pts (93/76) |
+| 1 | r/minnesotavikings | ? | unverified | unverified | held to wk of 12-07 (pack cut to 3) | 8-3, 91%; vs CAR wk 13 worth ~14 pts (96/82) |
+| 1 | r/Seahawks | ? | unverified | unverified | redrafted 2026-11-30 (11-16, 11-23 drafts never sent) | 6-5, 41%; vs DAL wk 13 (MNF) worth ~27 pts (50/23); KC over LA Thu 45 vs 36 |
+| 2 | r/LosAngelesRams | ? | unverified | | not contacted | 7-4, 54%; vs KC wk 13 (Thu) worth ~23 pts (67/44) |
 | 2 | r/Patriots | ? | unverified | | not contacted | 5-5, 48%; at LAC wk 12 worth ~32 pts |
 | 2 | r/steelers | ? | unverified | | not contacted | 6-4, 62%; vs DEN wk 12 worth ~25 pts |
 | 2 | r/Browns | ? | unverified | | not contacted | 6-4, 52%; vs LV wk 12 worth ~30 pts |
-| 2 | r/NYGiants | ? | unverified | | not contacted | 6-3-1, 73%, 71% East; at IND wk 12 worth ~25 pts |
-| 2 | r/panthers | ? | unverified | | not contacted | 5-5, 58%, leads South; at TB wk 12 worth ~42 pts |
+| 2 | r/NYGiants | ? | unverified | | not contacted | 7-3-1, 76%, 73% East; vs SF wk 13 worth ~22 pts (90/68) |
+| 2 | r/panthers | ? | unverified | | not contacted | 5-5, 58%; MNF at TB 11-30 worth ~45 pts (84/39) |
 | 2 | r/cowboys | ? | unverified | | not contacted | 5-6, 21%; Thanksgiving vs PHI worth ~17 pts |
 | 3 | r/eagles | ? | unverified | | not contacted | 2-7, 1%; draft-order angle instead |
 | 3 | r/KansasCityChiefs | ? | unverified | | not contacted | 7-2, 98% (seeding angle) |
