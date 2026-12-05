@@ -1,0 +1,684 @@
+{
+  "day": "2026-12-04",
+  "generated": "2026-12-05T11:54:34.961Z",
+  "traffic": {
+    "yesterday": {
+      "pageviews": 102,
+      "visits": 21,
+      "topPages": [
+        {
+          "path": "/nfl/teams/chicago-bears/",
+          "views": 14,
+          "visits": 5
+        },
+        {
+          "path": "/",
+          "views": 8,
+          "visits": 8
+        },
+        {
+          "path": "/nfl/teams/kansas-city-chiefs/",
+          "views": 5,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/green-bay-packers/",
+          "views": 5,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/jacksonville-jaguars/",
+          "views": 4,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/pittsburgh-steelers/",
+          "views": 4,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/new-york-jets/",
+          "views": 4,
+          "visits": 1
+        },
+        {
+          "path": "/nfl/teams/detroit-lions/",
+          "views": 4,
+          "visits": 1
+        },
+        {
+          "path": "/nfl/teams/buffalo-bills/",
+          "views": 4,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/playoff-scenarios/",
+          "views": 4,
+          "visits": 4
+        },
+        {
+          "path": "/nfl/teams/denver-broncos/",
+          "views": 3,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/houston-texans/",
+          "views": 3,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/new-york-jets/rooting-guide/",
+          "views": 3,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/cleveland-browns/",
+          "views": 3,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/chicago-bears/rooting-guide/",
+          "views": 3,
+          "visits": 0
+        }
+      ],
+      "referrers": [
+        {
+          "host": "(direct)",
+          "visits": 14
+        },
+        {
+          "host": "www.google.com",
+          "visits": 4
+        },
+        {
+          "host": "search.yahoo.com",
+          "visits": 2
+        },
+        {
+          "host": "www.bing.com",
+          "visits": 1
+        },
+        {
+          "host": "clinchscenarios.com",
+          "visits": 0
+        }
+      ],
+      "countries": [
+        {
+          "country": "US",
+          "visits": 20
+        },
+        {
+          "country": "DE",
+          "visits": 1
+        }
+      ],
+      "devices": [
+        {
+          "type": "desktop",
+          "visits": 15
+        },
+        {
+          "type": "mobile",
+          "visits": 6
+        }
+      ]
+    },
+    "last7": {
+      "pageviews": 733,
+      "visits": 174,
+      "topPages": [
+        {
+          "path": "/nfl/teams/buffalo-bills/",
+          "views": 73,
+          "visits": 8
+        },
+        {
+          "path": "/",
+          "views": 69,
+          "visits": 68
+        },
+        {
+          "path": "/nfl/teams/kansas-city-chiefs/",
+          "views": 48,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/denver-broncos/",
+          "views": 41,
+          "visits": 1
+        },
+        {
+          "path": "/nfl/teams/cincinnati-bengals/",
+          "views": 39,
+          "visits": 4
+        },
+        {
+          "path": "/nfl/teams/jacksonville-jaguars/",
+          "views": 32,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/houston-texans/",
+          "views": 32,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/cleveland-browns/",
+          "views": 31,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/buffalo-bills/rooting-guide/",
+          "views": 29,
+          "visits": 28
+        },
+        {
+          "path": "/nfl/teams/chicago-bears/",
+          "views": 27,
+          "visits": 13
+        },
+        {
+          "path": "/nfl/teams/pittsburgh-steelers/",
+          "views": 22,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/playoff-scenarios/",
+          "views": 22,
+          "visits": 16
+        },
+        {
+          "path": "/nfl/teams/new-england-patriots/",
+          "views": 21,
+          "visits": 2
+        },
+        {
+          "path": "/nfl/teams/las-vegas-raiders/",
+          "views": 16,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/new-york-giants/",
+          "views": 15,
+          "visits": 1
+        }
+      ],
+      "referrers": [
+        {
+          "host": "(direct)",
+          "visits": 113
+        },
+        {
+          "host": "www.google.com",
+          "visits": 41
+        },
+        {
+          "host": "www.bing.com",
+          "visits": 9
+        },
+        {
+          "host": "search.yahoo.com",
+          "visits": 5
+        },
+        {
+          "host": "bing.com",
+          "visits": 5
+        },
+        {
+          "host": "webmailab.juno.com",
+          "visits": 1
+        },
+        {
+          "host": "clinchscenarios.com",
+          "visits": 0
+        }
+      ],
+      "countries": [
+        {
+          "country": "US",
+          "visits": 160
+        },
+        {
+          "country": "CA",
+          "visits": 7
+        },
+        {
+          "country": "AU",
+          "visits": 2
+        },
+        {
+          "country": "CN",
+          "visits": 2
+        },
+        {
+          "country": "LT",
+          "visits": 1
+        },
+        {
+          "country": "DE",
+          "visits": 1
+        }
+      ],
+      "devices": [
+        {
+          "type": "desktop",
+          "visits": 94
+        },
+        {
+          "type": "mobile",
+          "visits": 78
+        },
+        {
+          "type": "tablet",
+          "visits": 2
+        }
+      ],
+      "referrerPages": [
+        {
+          "url": "www.google.com/",
+          "visits": 41
+        },
+        {
+          "url": "www.bing.com/",
+          "visits": 9
+        },
+        {
+          "url": "bing.com/",
+          "visits": 5
+        },
+        {
+          "url": "search.yahoo.com/",
+          "visits": 5
+        },
+        {
+          "url": "webmailab.juno.com/",
+          "visits": 1
+        }
+      ],
+      "browsers": [
+        {
+          "name": "MobileSafari",
+          "visits": 68
+        },
+        {
+          "name": "Unknown",
+          "visits": 36
+        },
+        {
+          "name": "Chrome",
+          "visits": 34
+        },
+        {
+          "name": "Edge",
+          "visits": 11
+        },
+        {
+          "name": "ChromeMobile",
+          "visits": 10
+        },
+        {
+          "name": "Firefox",
+          "visits": 9
+        }
+      ],
+      "os": [
+        {
+          "name": "iOS",
+          "visits": 70
+        },
+        {
+          "name": "Windows",
+          "visits": 42
+        },
+        {
+          "name": "Unknown",
+          "visits": 36
+        },
+        {
+          "name": "Linux",
+          "visits": 9
+        },
+        {
+          "name": "Android",
+          "visits": 9
+        },
+        {
+          "name": "MacOSX",
+          "visits": 5
+        }
+      ],
+      "landingPages": [
+        {
+          "path": "/",
+          "visits": 68
+        },
+        {
+          "path": "/nfl/teams/buffalo-bills/rooting-guide/",
+          "visits": 28
+        },
+        {
+          "path": "/nfl/playoff-scenarios/",
+          "visits": 16
+        },
+        {
+          "path": "/nfl/teams/chicago-bears/",
+          "visits": 13
+        },
+        {
+          "path": "/nfl/teams/detroit-lions/rooting-guide/",
+          "visits": 8
+        },
+        {
+          "path": "/nfl/teams/buffalo-bills/",
+          "visits": 8
+        },
+        {
+          "path": "/nfl/teams/green-bay-packers/rooting-guide/",
+          "visits": 6
+        },
+        {
+          "path": "/nfl/teams/cincinnati-bengals/",
+          "visits": 4
+        }
+      ]
+    },
+    "prior7": {
+      "pageviews": 880,
+      "visits": 520,
+      "topPages": [
+        {
+          "path": "/nfl/playoff-scenarios/",
+          "views": 290,
+          "visits": 290
+        },
+        {
+          "path": "/nfl/teams/buffalo-bills/",
+          "views": 70,
+          "visits": 20
+        },
+        {
+          "path": "/nfl/teams/buffalo-bills/rooting-guide/",
+          "views": 60,
+          "visits": 40
+        },
+        {
+          "path": "/",
+          "views": 60,
+          "visits": 60
+        },
+        {
+          "path": "/nfl/teams/denver-broncos/",
+          "views": 50,
+          "visits": 10
+        },
+        {
+          "path": "/nfl/teams/cincinnati-bengals/",
+          "views": 30,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/kansas-city-chiefs/",
+          "views": 30,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/san-francisco-49ers/",
+          "views": 20,
+          "visits": 10
+        },
+        {
+          "path": "/nfl/teams/jacksonville-jaguars/",
+          "views": 20,
+          "visits": 0
+        },
+        {
+          "path": "/nfl/teams/detroit-lions/rooting-guide/",
+          "views": 20,
+          "visits": 20
+        },
+        {
+          "path": "/nfl/teams/new-orleans-saints/",
+          "views": 20,
+          "visits": 10
+        },
+        {
+          "path": "/nfl/teams/cleveland-browns/",
+          "views": 20,
+          "visits": 0
+        },
+        {
+          "path": "/nba/teams/philadelphia-76ers/",
+          "views": 10,
+          "visits": 10
+        },
+        {
+          "path": "/nba/teams/milwaukee-bucks/",
+          "views": 10,
+          "visits": 10
+        },
+        {
+          "path": "/nfl/teams/carolina-panthers/",
+          "views": 10,
+          "visits": 0
+        }
+      ],
+      "referrers": [
+        {
+          "host": "(direct)",
+          "visits": 470
+        },
+        {
+          "host": "bing.com",
+          "visits": 30
+        },
+        {
+          "host": "www.google.com",
+          "visits": 10
+        },
+        {
+          "host": "www.bing.com",
+          "visits": 10
+        },
+        {
+          "host": "clinchscenarios.com",
+          "visits": 0
+        }
+      ],
+      "countries": [
+        {
+          "country": "US",
+          "visits": 490
+        },
+        {
+          "country": "GB",
+          "visits": 10
+        },
+        {
+          "country": "IN",
+          "visits": 10
+        },
+        {
+          "country": "CL",
+          "visits": 10
+        }
+      ],
+      "devices": [
+        {
+          "type": "desktop",
+          "visits": 410
+        },
+        {
+          "type": "mobile",
+          "visits": 110
+        }
+      ]
+    }
+  },
+  "product": {
+    "users": {
+      "total": 1,
+      "yesterday": 0
+    },
+    "groups": {
+      "nfl": {
+        "total": 1,
+        "yesterday": 0
+      },
+      "nba": {
+        "total": 1,
+        "yesterday": 0
+      }
+    },
+    "groupMembers": {
+      "total": 2,
+      "yesterday": 0
+    },
+    "brackets": {
+      "nfl": {
+        "total": 0,
+        "yesterday": 0
+      },
+      "nba": {
+        "total": 0,
+        "yesterday": 0
+      }
+    },
+    "savedScenarios": {
+      "total": 1,
+      "yesterday": 0
+    },
+    "chatMessages": {
+      "total": 0,
+      "yesterday": 0
+    },
+    "emailsSent": {
+      "total": 0,
+      "yesterday": 0
+    }
+  },
+  "notes": [],
+  "series": [
+    {
+      "day": "2026-11-11",
+      "visits": 0,
+      "pageviews": 130
+    },
+    {
+      "day": "2026-11-12",
+      "visits": 20,
+      "pageviews": 70
+    },
+    {
+      "day": "2026-11-13",
+      "visits": 10,
+      "pageviews": 60
+    },
+    {
+      "day": "2026-11-14",
+      "visits": 20,
+      "pageviews": 20
+    },
+    {
+      "day": "2026-11-15",
+      "visits": 10,
+      "pageviews": 50
+    },
+    {
+      "day": "2026-11-16",
+      "visits": 50,
+      "pageviews": 110
+    },
+    {
+      "day": "2026-11-17",
+      "visits": 30,
+      "pageviews": 40
+    },
+    {
+      "day": "2026-11-18",
+      "visits": 20,
+      "pageviews": 40
+    },
+    {
+      "day": "2026-11-19",
+      "visits": 60,
+      "pageviews": 80
+    },
+    {
+      "day": "2026-11-20",
+      "visits": 50,
+      "pageviews": 160
+    },
+    {
+      "day": "2026-11-21",
+      "visits": 130,
+      "pageviews": 130
+    },
+    {
+      "day": "2026-11-22",
+      "visits": 140,
+      "pageviews": 160
+    },
+    {
+      "day": "2026-11-23",
+      "visits": 70,
+      "pageviews": 110
+    },
+    {
+      "day": "2026-11-24",
+      "visits": 20,
+      "pageviews": 90
+    },
+    {
+      "day": "2026-11-25",
+      "visits": 60,
+      "pageviews": 140
+    },
+    {
+      "day": "2026-11-26",
+      "visits": 40,
+      "pageviews": 70
+    },
+    {
+      "day": "2026-11-27",
+      "visits": 60,
+      "pageviews": 180
+    },
+    {
+      "day": "2026-11-28",
+      "visits": 10,
+      "pageviews": 10
+    },
+    {
+      "day": "2026-11-29",
+      "visits": 40,
+      "pageviews": 60
+    },
+    {
+      "day": "2026-11-30",
+      "visits": 40,
+      "pageviews": 70
+    },
+    {
+      "day": "2026-12-01",
+      "visits": 10,
+      "pageviews": 90
+    },
+    {
+      "day": "2026-12-02",
+      "visits": 0,
+      "pageviews": 150
+    },
+    {
+      "day": "2026-12-03",
+      "visits": 10,
+      "pageviews": 160
+    },
+    {
+      "day": "2026-12-04",
+      "visits": 10,
+      "pageviews": 100
+    }
+  ]
+}
