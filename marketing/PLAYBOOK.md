@@ -26,7 +26,7 @@ No X/Bluesky accounts for now (Josh's call).
 
 ## Josh's weekly time budget (10 min total)
 One GitHub issue each Monday, "Marketing: week of <date>": 3-5 modmails to paste (~1 min each), at most one optional organic item, and a 3-line status. Josh pastes mod replies back into the issue.
-If last week's modmails weren't sent, don't stack a new batch on top: redraft the same subs with fresh numbers (stale odds can't go out) and close the old issue once they're sent. The weekly ask never grows past 5. Learned 2026-11-30: two 5-mail packs in a row went unsent, so the default is now 3 modmails a week (highest-stakes games first); grow back toward 5 only after Josh is sending regularly.
+If last week's modmails weren't sent, don't stack a new batch on top: redraft the same subs with fresh numbers (stale odds can't go out) and close the old issue once they're sent. The weekly ask never grows past 5. Learned 2026-11-30: two 5-mail packs in a row went unsent, so the default is now 3 modmails a week (highest-stakes games first); grow back toward 5 only after Josh is sending regularly. Learned 2026-12-07: a third pack (3 mails) also went unsent, so each pack now leads with ONE must-send modmail ("if you only do one thing") and marks the rest optional; superseded marketing issues get closed so Josh sees a single open one.
 
 ## Files
 - PLAYBOOK.md (this file): strategy and rules. Director owns; edits in place.
