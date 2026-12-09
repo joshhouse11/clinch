@@ -1,6 +1,6 @@
 {
   "_readme": "2027 NBA draft: first-round pick obligations and league pick limits. Sources: RealGM future draft details (as of Sept 2026), checked against NBA.com transactions through Nov 11, 2026, NBA.com 3-2-1 lottery announcement (May 28, 2026). Rules apply in order. Team codes are ESPN's (GS, NO, NY, SA, UTAH, WSH).",
-  "asOf": "2026-11-12",
+  "asOf": "2026-12-08",
   "format": "321",
   "bans": [
     {
@@ -164,6 +164,7 @@
     "2026015",
     "2026016",
     "2026017",
-    "2026018"
+    "2026018",
+    "2026019"
   ]
 }
